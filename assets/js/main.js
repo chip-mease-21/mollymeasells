@@ -223,7 +223,11 @@
         var items = (d && d.notes) || [];
         if (!items.length) { return; }
         notesHost.innerHTML = "";
-        items.slice(0, 6).forEach(function (n) {
+        // Newest first. A number in data-notes caps how many show (home page).
+        var limit = parseInt(notesHost.getAttribute("data-notes"), 10);
+        var list = items.slice().reverse();
+        if (limit > 0) { list = list.slice(0, limit); }
+        list.forEach(function (n) {
           var el = document.createElement("article");
           el.className = "note";
           var date = document.createElement("p");
