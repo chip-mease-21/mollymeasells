@@ -264,7 +264,7 @@ h3 { font-size: clamp(1.35rem, 2.4vw, 1.75rem); }
 }
 .passage__stops {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(4, 1fr);
   gap: 1rem;
 }
 .passage__stop { position: relative; padding-right: 1rem; }
@@ -520,6 +520,7 @@ h3 { font-size: clamp(1.35rem, 2.4vw, 1.75rem); }
    Responsive
    ============================================ */
 @media (max-width: 900px) {
+  .passage__stops { grid-template-columns: repeat(2, 1fr); row-gap: 2rem; }
   .hero__grid { grid-template-columns: 1fr; }
   .hero__frame { max-width: 380px; margin-inline: auto; order: -1; }
   .hero__photo { border-radius: 200px 200px 18px 18px; }
