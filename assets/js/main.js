@@ -142,12 +142,12 @@
     var run = function () {
       window.setTimeout(function () {
         if (fill) {
-          if (vertical) { fill.style.height = "62%"; }
-          else { fill.style.width = "62%"; }
+          if (vertical) { fill.style.height = "71%"; }
+          else { fill.style.width = "71%"; }
         }
         stops.forEach(function (s, i) {
           window.setTimeout(function () {
-            if (i < 2) { s.classList.add("is-on"); }
+            if (i < 3) { s.classList.add("is-on"); }
           }, 500 + i * 700);
         });
       }, 350);
